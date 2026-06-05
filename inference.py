@@ -28,6 +28,9 @@ stop_words = set(stopwords.words('english'))
 w2v = Word2Vec.load("./self_embeddings.npy")
 
 
+def abcd(text):
+    return text
+
 def preprocess(text):
     text = text.lower()
     text = re.sub('\n',' ',text)
